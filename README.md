@@ -1,117 +1,94 @@
-# FitTrack Pro - Your Personal Fitness Companion
+<div align="right">
 
-**Five-Word Summary**: Cross-platform fitness tracking mobile application
+**English** · [Bahasa Indonesia](README.id.md)
 
-## Project Overview
-FitTrack Pro is a comprehensive fitness tracking application built with Flutter that helps users monitor their workouts, nutrition, sleep patterns, and overall fitness progress. The application provides an intuitive interface for tracking various aspects of personal fitness and wellness.
+</div>
 
-## Problem Statement
-In today's fast-paced world, maintaining a consistent fitness routine and tracking progress can be challenging. Many fitness apps either focus on a single aspect of wellness or provide complex interfaces that overwhelm users. There's a need for a unified, user-friendly platform that helps individuals track their complete fitness journey.
+# FitTrack Pro: workout
 
-## Target Users / Use Cases
-- Fitness enthusiasts looking to track their workout progress
-- Individuals starting their fitness journey who need guidance
-- People who want to monitor their sleep patterns and nutrition
-- Users who want to maintain a visual record of their fitness transformation
-- Anyone seeking a comprehensive fitness tracking solution
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](#tech-stack)
 
-## Tech Stack
-- Flutter (Cross-platform development)
-- Dart (Programming language)
-- Material Design (UI framework)
-- Flutter Charts (Data visualization)
-- Custom Calendar Agenda (Scheduling)
+FitTrack Pro brings workouts, meals and sleep into one fitness app. After onboarding and a profile with height, weight and age, users follow workout plans, schedule sessions, plan meals with nutrition details, track sleep and compare progress photos and charts.
 
-**Tags**: #Flutter #FitnessApp #CrossPlatform #MobileDevelopment #HealthTech
+**Product form:** a mobile app for Android and iOS. It is a UI study with sample data, not connected to wearables.
 
-## Methodology / Workflow
-The application follows a modular architecture with separate components for different features:
-1. User authentication and onboarding
-2. Main dashboard with activity overview
-3. Workout tracking and logging
-4. Sleep pattern monitoring
-5. Meal planning and nutrition tracking
-6. Progress photo documentation
-7. User profile management
+## Table of contents
 
-## Project Structure
+- [Background](#background)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Testing](#testing)
+- [Status](#status)
+- [Getting started](#getting-started)
+- [Author](#author)
+
+## Background
+
+Fitness apps often cover one habit. This project explores a "3 in 1" tracker and practises charts (fl_chart), progress bars and a calendar agenda across about thirty screens.
+
+## Features
+
+**Start**
+- Onboarding, sign up, login and complete profile.
+- Goal selection.
+
+**Workouts**
+- Activity tracker and workout tracker.
+- Workout detail with steps, custom repetitions and weights.
+- Workout schedule and finished workout screen.
+
+**Meals and sleep**
+- Meal planner, meal schedule and food details with nutrition.
+- Sleep tracker, sleep schedule and bedtime alarm.
+
+**Progress**
+- Progress photos with side-by-side comparison.
+- Charts for weight and activity.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U["User"] --> S["Flutter screens"]
+    S --> W["Shared widgets and theme"]
+    S --> D["Sample data in Dart<br/>no back end"]
 ```
-lib/
-├── common/         # Shared utilities and constants
-├── common_widget/  # Reusable UI components
-├── pages/          # Feature-specific screens
-│   ├── home/
-│   ├── login/
-│   ├── main_tab/
-│   ├── meal_planner/
-│   ├── on_boarding/
-│   ├── photo_progress/
-│   ├── profile/
-│   ├── sleep_tracker/
-│   └── workout_tracker/
-└── main.dart       # Application entry point
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Language and framework | Flutter, Dart (SDK `>=3.0.2 <4.0.0`) |
+| Interface | carousel_slider, fl_chart, intl |
+
+`dev_lib/calendar_agenda` is a local copy of the calendar_agenda package adapted for this design.
+
+## Testing
+
+No project tests yet. The only test is the counter test that `flutter create` generates, and it does not match this app.
+
+## Status
+
+A UI slicing project for practice and portfolio. Screens run on static sample data: there is no back end, real sign-in or payment, and the code is not production ready.
+
+## Getting started
+
+### Requirements
+
+- Flutter 3.10 or a later 3.x release (Dart SDK `>=3.0.2 <4.0.0`)
+
+### Run
+
+```bash
+git clone https://github.com/Rizky28eka/fittrack.git
+cd fittrack
+flutter pub get
+flutter run
 ```
 
-## Key Features
-- Workout tracking and logging
-- Sleep pattern monitoring
-- Meal planning and nutrition tracking
-- Progress photo documentation
-- Interactive charts and progress visualization
-- Customizable user profiles
-- Cross-platform compatibility
+## Author
 
-## Data Source & Preprocessing
-The application uses local storage for user data and progress tracking. All data is processed and stored securely on the device, with options for cloud synchronization in future updates.
-
-## Challenges & Solutions
-- **Challenge**: Creating an intuitive UI for complex fitness tracking
-  **Solution**: Implemented a tab-based navigation with clear visual hierarchy
-- **Challenge**: Cross-platform consistency
-  **Solution**: Utilized Flutter's widget system for consistent UI across platforms
-- **Challenge**: Performance optimization
-  **Solution**: Implemented efficient state management and lazy loading
-
-## Results & Impact
-The application provides a seamless experience for users to:
-- Track their fitness journey comprehensively
-- Monitor progress through visual charts and photos
-- Maintain consistent workout and nutrition habits
-- Access all fitness-related features in one platform
-
-## Demo / Screenshots
-*[Screenshots will be added here]*
-
-## Future Improvements
-- Cloud synchronization for data backup
-- Social features for community engagement
-- Integration with wearable devices
-- AI-powered workout recommendations
-- Advanced analytics and insights
-- Custom workout plan generation
-
-## Lessons Learned
-- Importance of modular architecture for maintainability
-- Value of consistent UI/UX across platforms
-- Need for efficient state management in complex applications
-- Benefits of using Flutter for cross-platform development
-
-## Installation & Setup Guide
-1. Ensure you have Flutter SDK installed (version >=3.0.2)
-2. Clone the repository:
-   ```bash
-   git clone [repository-url]
-   ```
-3. Install dependencies:
-   ```bash
-   flutter pub get
-   ```
-4. Run the application:
-   ```bash
-   flutter run
-   ```
-
-## Credits / Acknowledgments
-- Flutter team for the amazing framework
-- Contributors to the open-source packages used in this project
-- Design inspiration from modern fitness applications
+**Rizky Eka Haryadi**  
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
